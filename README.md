@@ -1,20 +1,20 @@
 <div align="center">
 
 ## Hello! welcome to my github profile :p
+<p>
+  <img src="https://img.shields.io/github/followers/Bluescreen-yt?style=flat-square&logo=github&color=blue&labelColor=gray" />
+  <img src="https://komarev.com/ghpvc/?username=Bluescreen-yt&style=flat-square&color=blue&labelColor=gray&label=VIEWS" />
+</p>
 just code hobbyist, that likes to code from time to time, feel free to try out my stuff.
 
-<!-- <img width="100%" src=""/>  TO DO: create animated 2D pixel art banner -->
 
-<p>
-  <img src="https://img.shields.io/github/followers/Bluescreen-yt?style=for-the-badge&logo=github&color=blue" />
-  <img src="https://komarev.com/ghpvc/?username=Bluescreen-yt&style=for-the-badge&labelColor=blue&label=VIEWS" />
-</p>
+<img width="80%" src="banner.gif"/>
 
 **stuff i use ^-^**<br>
 ![My Skills](https://skillicons.dev/icons?i=vscode,python,blender,godot,linux,arch,debian,obsidian,discord,git,github,md,lua,neovim)
 </div>
 
-<img src="separator.png" width="100%" height="1px">
+<img src="separator.png" width="100%" height="1px"> <br>
 
 ```toml
 my_hobbies = [
