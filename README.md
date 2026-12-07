@@ -8,7 +8,7 @@
 just code hobbyist, that likes to code from time to time, feel free to try out my stuff.
 
 
-<img width="80%" src="banner.gif"/>
+<img width="80%" src="banner.png"/>
 
 **stuff i use ^-^**<br>
 ![My Skills](https://skillicons.dev/icons?i=vscode,python,blender,godot,linux,arch,debian,obsidian,discord,git,github,md,lua,neovim)
